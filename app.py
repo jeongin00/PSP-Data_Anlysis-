@@ -25,7 +25,7 @@ df_congestion = pd.read_csv("혼잡도변환.csv")  # 측정시간, 구, 혼잡�
 df_subway = pd.read_csv("지하철.csv")  # 요일, 역명 등 포함
 
 # 🔹 3. 날씨 API 정보
-API_KEY = "870149e3ea42fccbd6ec5dff14fd193e"
+API_KEY = os.environ.get("WEATHER_API_KEY")
 CITY = "Seoul"
 WEATHER_URL = f"http://api.openweathermap.org/data/2.5/forecast?q={CITY}&appid={API_KEY}&units=metric&lang=kr"
 
